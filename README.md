@@ -1,109 +1,49 @@
-<h2 align="center">👋 Hey there!</h2>
+# José Miguel Fernández
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jomiferse&color=blueviolet"/>
-</p>
+**Backend Software Engineer** · Granada, Spain
 
-<hr/>
+Java & Spring Boot · Distributed systems · Software architecture
 
-<img align="right" src="https://octodex.github.com/images/red-polo.png" width="25%">
+[Website](https://www.jomiferse.com/en/) · [Technical writing](https://www.jomiferse.com/en/blog/) · [LinkedIn](https://www.linkedin.com/in/jomiferse/)
 
-{
+---
 
-* 👨‍💻 `My name is`: **José Miguel**  
-* 🧭 `From`: **Spain**  
-* 💼 `Role`: **Software Engineer**  
-* 🎯 `Focus`: **Backend, Microservices & DevOps**  
-* 🌱 `Currently learning`: **Kubernetes & Cloud-Native patterns**  
-* 🔧 `Main tech`: **Java · Spring Boot · Microservices**  
-* 💻 `Stacks I work with`: **Java + Spring Boot** · **PHP (legacy & platforms)**  
-* ❤️ `I enjoy`: **Clean architectures, performance & solving complex problems**
+I build backend systems that are reliable in production and straightforward for the next engineer to maintain. I have over six years of software development experience, spanning cloud-native services, platform modernisation and full-stack applications.
 
-}
+Currently at **CGI**, working on backend systems for The Workshop. My recent work includes:
 
-<br/>
+- Migrating functionality from a Scala monolith into Java and Spring Boot services, with contract tests and versioned PostgreSQL migrations.
+- Building REST APIs and event-driven integrations, with attention to resilience, consistency and observability.
+- Prototyping a real-time gateway with WebSockets, Redis and gRPC, and collaborating with platform teams on delivery and operations.
 
-<h2 align="center">☕ GitHub Stats</h2>
+## Selected projects
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jomiferse&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jomiferse&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jomiferse&theme=tokyonight" />
-</p>
+| Project | What it does |
+| --- | --- |
+| [Market Relay](https://github.com/jomiferse/market-relay) | Market-data ingestion service with a durable scheduler, append-only observations and explicit data-governance policies. |
+| [Holdria](https://github.com/jomiferse/holdria) | Self-hosted investment portfolio tracker built with Next.js, TypeScript and PostgreSQL. |
+| [CV Studio](https://github.com/jomiferse/cv-studio) | Privacy-first résumé editor with structured JSON, live preview and printable PDF export. |
+| [Enuncia](https://github.com/jomiferse/enuncia) | Interactive logic practice with exercises, worked solutions and progress tracking. |
+| [jomiferse.com](https://github.com/jomiferse/jomiferse.com) | Bilingual engineering portfolio and technical blog built with Astro and TypeScript, deployed to Cloudflare Workers. |
 
-<br/>
+## Technical writing
 
-<h2 align="center">🌱 Core Skills</h2>
+I write practical engineering guides with examples, implementation trade-offs and reproducible experiments.
 
-<h4 align="center">💻 Programming Languages</h4>
+- [Orchestrating coding agents with Orca and OpenSpec](https://www.jomiferse.com/en/blog/orchestrating-coding-agents-orca-openspec-sdd/) — specification-driven development, isolated worktrees and review gates.
+- [OpenSpec and Spring Boot: implementing a filter without breaking pagination](https://www.jomiferse.com/en/blog/openspec-codex-spring-boot-filter/) — from an explicit change contract to integration tests.
+- [PostgreSQL transactional outbox and idempotent consumers](https://www.jomiferse.com/en/blog/postgresql-transactional-outbox-idempotent-consumer/) — a reproducible failure-and-replay lab for duplicate event delivery.
 
-<p align="center">
-  <img alt="Java" src="https://custom-icon-badges.demolab.com/badge/Java-007396.svg?logo=java&logoColor=white">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4.svg?logo=php&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB.svg?logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC.svg?logo=typescript&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black">
-  <img alt="SQL" src="https://custom-icon-badges.demolab.com/badge/SQL-025E8C.svg?logo=database&logoColor=white">
-</p>
+## Engineering toolkit
 
-<h4 align="center">🧩 Backend & Architecture</h4>
+| Area | Technologies and practices |
+| --- | --- |
+| Backend | Java, Spring Boot, REST, FastAPI, PHP |
+| Data & messaging | PostgreSQL, Redis, RabbitMQ, Kafka, Liquibase |
+| Delivery & operations | Docker, Kubernetes, CI/CD, Cloudflare, Grafana |
+| Quality | JUnit, Pact, integration testing, code review |
+| Product development | TypeScript, React, Next.js, Astro |
 
-<p align="center">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F.svg?logo=springboot&logoColor=white">
-  <img alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F.svg?logo=springsecurity&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688.svg?logo=fastapi&logoColor=white">
-  <img alt="Alembic" src="https://img.shields.io/badge/Alembic-333333.svg">
-  <img alt="Microservices" src="https://img.shields.io/badge/Microservices-5A67D8.svg?logo=apache&logoColor=white">
-  <img alt="REST API" src="https://img.shields.io/badge/REST_API-02569B.svg?logo=api&logoColor=white">
-  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600.svg?logo=rabbitmq&logoColor=white">
-  <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache_Kafka-231F20.svg?logo=apachekafka&logoColor=white">
-  <img alt="Liquibase" src="https://img.shields.io/badge/Liquibase-2962FF.svg?logo=liquibase&logoColor=white">
-</p>
+I am particularly interested in making AI-assisted development a verifiable engineering workflow: clear specifications, small reviewable changes, automated tests and human judgement.
 
-<h4 align="center">Frontend & UI</h4>
-
-<p align="center">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB.svg?logo=react&logoColor=black">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000.svg?logo=nextdotjs&logoColor=white">
-  <img alt="Astro" src="https://img.shields.io/badge/Astro-FF5D01.svg?logo=astro&logoColor=white">
-</p>
-
-<h4 align="center">🗄 Databases & Data</h4>
-
-<p align="center">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?logo=postgresql&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1.svg?logo=mysql&logoColor=white">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D.svg?logo=redis&logoColor=white">
-  <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571.svg?logo=elasticsearch&logoColor=white">
-</p>
-
-<h4 align="center">⚙ DevOps & Cloud-Native</h4>
-
-<p align="center">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5.svg?logo=kubernetes&logoColor=white">
-  <img alt="CI/CD" src="https://img.shields.io/badge/CI/CD-0A0A0A.svg?logo=githubactions&logoColor=white">
-  <img alt="Maven" src="https://img.shields.io/badge/Apache_Maven-C71A36.svg?logo=apache-maven&logoColor=white">
-</p>
-
-<h4 align="center">🧪 Testing & Quality</h4>
-
-<p align="center">
-  <img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162.svg?logo=junit5&logoColor=white">
-  <img alt="Pact" src="https://img.shields.io/badge/Pact-6D3ADB.svg?logo=pact&logoColor=white">
-</p>
-
-<h4 align="center">🧠 Collaboration & Tooling</h4>
-
-<p align="center">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white">
-  <img alt="GitLab" src="https://img.shields.io/badge/GitLab-FCA121.svg?logo=gitlab&logoColor=white">
-  <img alt="Notion" src="https://img.shields.io/badge/Notion-000000.svg?logo=notion&logoColor=white">
-  <img alt="Agile" src="https://img.shields.io/badge/Agile-0052CC.svg?logo=jira&logoColor=white">
-</p>
-
-<br/>
-
-<h2 align="center">📌 Pinned Repositories</h2>
-<p align="center">Some of my highlighted work.</p>
+For project case studies and more about my professional experience, visit [jomiferse.com](https://www.jomiferse.com/en/about/).
